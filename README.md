@@ -10,6 +10,7 @@
 
 Engineered for the **BlackBerry QNX Global Hackathon 2026** (*Developer Tooling & Host Tools* + *Best Codelab/Tutorial* + *Best Use of QNX-specific Technologies*).
 
+- **Video Demo (YouTube):** https://youtu.be/5o4fcBTkpa4?si=ITYUrK3UGGQ0xygL
 - **Live 4-Screen Titanium Studio:** https://amazing200guy1-a11y.github.io/qnxsched/
 - **Step-by-Step Codelab:** [CODELAB.md](CODELAB.md)
 - **Titanium 3D Motion Intro:** [intro.html](https://amazing200guy1-a11y.github.io/qnxsched/intro.html)
